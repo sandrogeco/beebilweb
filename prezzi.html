@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Configurazioni e Prezzi — AZIENDA</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="logo"><a href="index.html">🐝 AZIENDA</a></div>
+      <nav>
+        <a href="index.html">Prodotto</a>
+        <a href="prezzi.html" class="btn-nav active">Configurazioni e Prezzi</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Configurazioni e Prezzi</h1>
+      <p>Scegli la configurazione più adatta al tuo apiario.</p>
+    </div>
+  </section>
+
+  <!-- HARDWARE -->
+  <section class="hw-section">
+    <div class="container">
+      <h2>Hardware — acquisto una tantum</h2>
+      <p class="section-sub">Ogni sistema è composto da una <strong>base</strong> e uno o più <strong>gruppi di bilance</strong> collegati in bus.</p>
+
+      <div class="grid-2 hw-cards">
+
+        <div class="hw-card">
+          <div class="hw-icon"><i class="fa-solid fa-microchip"></i></div>
+          <div class="hw-body">
+            <h3>Base</h3>
+            <p>Unità autonoma con modem LTE, GPS, batteria e pannello solare. Gestisce fino a <strong>30 bilance</strong> sullo stesso bus.</p>
+            <ul class="feat-list">
+              <li>Modem LTE 4G</li>
+              <li>GPS integrato</li>
+              <li>Batteria + pannello solare</li>
+              <li>Connessione VPN sicura</li>
+            </ul>
+          </div>
+          <div class="hw-price">COSTO_BASE</div>
+        </div>
+
+        <div class="hw-card">
+          <div class="hw-icon"><i class="fa-solid fa-weight-hanging"></i></div>
+          <div class="hw-body">
+            <h3>Gruppo 3 bilance</h3>
+            <p>Tre bilance di precisione da 200 kg collegate in bus RS-485. Acquistabili in multipli per espandere il sistema.</p>
+            <ul class="feat-list">
+              <li>Celle di carico Mavin DNAx 200 kg</li>
+              <li>Connessione bus RS-485</li>
+              <li>Fino a 10 gruppi per base</li>
+              <li>Installazione modulare</li>
+            </ul>
+          </div>
+          <div class="hw-price">COSTO_3 <span>/ 3 bilance</span></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CANONI -->
+  <section class="canon-section">
+    <div class="container">
+      <h2>Canoni annuali</h2>
+      <p class="section-sub">Il canone base è fisso per ogni unità installata. Il canone bilance dipende dal numero totale di bilance collegate.</p>
+
+      <!-- Canone base -->
+      <div class="canon-base-box">
+        <div>
+          <h3>Canone Base</h3>
+          <p>Include: piattaforma cloud, VPN, aggiornamenti firmware, supporto tecnico.</p>
+        </div>
+        <div class="canon-base-price">CANONE_BASE <span>/ anno per base</span></div>
+      </div>
+
+      <!-- Piani bilance -->
+      <h3 class="plans-title">Piani bilance <span>— si somma al Canone Base</span></h3>
+      <div class="grid-3 plans">
+
+        <div class="plan-card">
+          <div class="plan-badge">Piano S</div>
+          <div class="plan-range">3 – 9 bilance</div>
+          <div class="plan-price">TARIFFA_S <span>/ bilancia / anno</span></div>
+          <div class="plan-example">
+            Es. 6 bilance:<br>
+            <strong>CANONE_BASE + 6 × TARIFFA_S</strong>
+          </div>
+          <a href="#contatti" class="btn-outline">Richiedi info</a>
+        </div>
+
+        <div class="plan-card featured">
+          <div class="plan-badge">Piano M</div>
+          <div class="plan-range">10 – 18 bilance</div>
+          <div class="plan-price">TARIFFA_M <span>/ bilancia / anno</span></div>
+          <div class="plan-example">
+            Es. 12 bilance:<br>
+            <strong>CANONE_BASE + 12 × TARIFFA_M</strong>
+          </div>
+          <a href="#contatti" class="btn-primary">Richiedi info</a>
+        </div>
+
+        <div class="plan-card">
+          <div class="plan-badge">Piano L</div>
+          <div class="plan-range">19 – 30 bilance</div>
+          <div class="plan-price">TARIFFA_L <span>/ bilancia / anno</span></div>
+          <div class="plan-example">
+            Es. 24 bilance:<br>
+            <strong>CANONE_BASE + 24 × TARIFFA_L</strong>
+          </div>
+          <a href="#contatti" class="btn-outline">Richiedi info</a>
+        </div>
+
+      </div>
+      <p class="pricing-note">* Tutti i prezzi sono IVA esclusa. Il canone si rinnova annualmente.</p>
+    </div>
+  </section>
+
+  <!-- SPECS -->
+  <section class="specs">
+    <div class="container">
+      <h2>Specifiche tecniche</h2>
+      <div class="grid-2">
+        <table class="spec-table">
+          <tr><th colspan="2">Hardware</th></tr>
+          <tr><td>Celle di carico</td><td>Mavin DNAx, 200 kg</td></tr>
+          <tr><td>Precisione</td><td>[Placeholder: ± X g]</td></tr>
+          <tr><td>Router</td><td>Teltonika RUT956</td></tr>
+          <tr><td>Connettività</td><td>4G LTE Cat 4</td></tr>
+          <tr><td>Alimentazione</td><td>[Placeholder: solare / rete / batteria]</td></tr>
+          <tr><td>Protezione</td><td>[Placeholder: IP67]</td></tr>
+          <tr><td>Max bilance per base</td><td>30</td></tr>
+        </table>
+        <table class="spec-table">
+          <tr><th colspan="2">Software / Cloud</th></tr>
+          <tr><td>Intervallo lettura</td><td>Configurabile (default 10s)</td></tr>
+          <tr><td>Storico dati</td><td>[Placeholder: X mesi/anni]</td></tr>
+          <tr><td>Accesso</td><td>Web browser, mobile</td></tr>
+          <tr><td>Allarmi</td><td>[Placeholder: email, SMS]</td></tr>
+          <tr><td>Export dati</td><td>CSV, [Placeholder]</td></tr>
+          <tr><td>Uptime garantito</td><td>[Placeholder: 99.X%]</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contatti" class="cta">
+    <div class="container">
+      <h2>Hai domande?</h2>
+      <p>Scrivici o chiamaci — ti risponderemo entro 24 ore.</p>
+      <div class="contact-grid">
+        <a href="mailto:[email]" class="btn-primary"><i class="fa-solid fa-envelope"></i> Scrivici</a>
+        <a href="tel:[telefono]" class="btn-outline-white"><i class="fa-solid fa-phone"></i> Chiamaci</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 AZIENDA — [Indirizzo] — [Email] — [Telefono]</p>
+    </div>
+  </footer>
+
+</body>
+</html>
